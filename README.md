@@ -11,11 +11,29 @@
 
 **重建 AI 时代的物理意义感。**
 
-[课程网站](https://aha-lab.ai/) · [English](README.en.md) · [使用与署名](ATTRIBUTION.md)
+[课程网站](https://aha-lab.ai/) · [参与共创](https://aha-lab.ai/contribute/) · [课堂记录](https://aha-lab.ai/field-notes/) · [关于我们](https://aha-lab.ai/about/) · [English](README.en.md) · [使用与署名](ATTRIBUTION.md)
 
 这里整理 AHALab · 极客工坊的公开课程与可复用工具。课程围绕两条方向持续展开：与他人合作、关心他人；与真实世界建立联系，通过观察、研究和动手来理解问题。
 
-## 选择一门课
+## 本周就能试的一节课 & 两件小事
+
+- **直接试一节 45 分钟免设备课**：[MoveLab「两帧之间，运动员何时过线？」](https://aha-lab.ai/course/movelab-pbl/try/)（打印 A4 两页即可上课，无需摄像头、网络或账号）
+- **小任务 1（工程师 / 测试者，约 15 分钟）**：在另一台设备关闭摄像头测试 MoveLab 的“跳一下”模拟（未遮挡 / 模拟遮挡各 3 次），通过 [实验复测 Issue 模板](https://github.com/AHALabAI/open-course/issues/new?template=experiment.yml) 提交结果
+- **小任务 2（教师 / 翻译者，约 30 分钟）**：校读一页教案、润色儿童指令或提出更好反例，通过 [改进材料 Issue 模板](https://github.com/AHALabAI/open-course/issues/new?template=edit.yml) 提交
+- **不想用 GitHub？** 教师与公众可直接通过 [官网共创与反馈入口](https://aha-lab.ai/contribute/) 提交三句话复盘
+
+## 线上最新公开课程（aha-lab.ai）
+
+| 主题 | 课程 | 入口 |
+|---|---|---|
+| 生态公益 AI | Project Avis · 训练你的自然之眼与自然之耳 | [进入课程](https://aha-lab.ai/course/project-avis-pbl/) |
+| 运动视觉与误差 | MoveLab · 捕获每一帧 | [主课](https://aha-lab.ai/course/movelab-pbl/) · [45 分钟试课单](https://aha-lab.ai/course/movelab-pbl/try/) |
+| 无障碍与包容 | 微光同行 · 多元身体与包容未来实验室 | [进入课程](https://aha-lab.ai/course/weiguang-inclusive-pbl/) |
+| 人文与产品设计 | 时光话匣 · 从一份关心到第一次真实反馈 | [进入课程](https://aha-lab.ai/course/shiguang-idea-to-action/) |
+| 跨学科创作 | 手指皮影戏 · 操偶 / 英语 / 语文 | [进入课程](https://aha-lab.ai/course/finger-shadow/) |
+| 游戏创作与复盘 | 画迷宫，养小动物 | [课程](https://aha-lab.ai/course/paper-maze-pbl/) · [教学复盘](https://aha-lab.ai/course/paper-maze-pbl/experience/teaching-retrospective.html) |
+
+## 选择一门仓内课
 
 | 主题 | 课程 | 形式与入口 |
 |---|---|---|

@@ -9,9 +9,29 @@
 
 **Rebuilding a sense of physical meaning in the age of AI.**
 
-[简体中文](README.md) · [Courses](https://aha-lab.ai/) · [Attribution](ATTRIBUTION.md)
+[简体中文](README.md) · [Courses](https://aha-lab.ai/en/) · [Contribute](https://aha-lab.ai/en/contribute/) · [Field Notes](https://aha-lab.ai/en/field-notes/) · [About](https://aha-lab.ai/en/about/) · [Attribution](ATTRIBUTION.md)
 
 AHALab explores AI and project-based learning through collaboration, care for others, and connections with the physical world. Observe, investigate, build, compare and revisit a question.
+
+## Try one lesson & two small tasks
+
+- **Ready-to-print 45-minute lesson (no hardware, no sign-up):** [MoveLab — When did the runner cross the line?](https://aha-lab.ai/en/course/movelab-pbl/try/)
+- **Task 1 (Engineers / Testers, ~15 min):** Reproduce the camera-off MoveLab jump simulation on your browser/device via the [experiment issue template](https://github.com/AHALabAI/open-course/issues/new?template=experiment.yml)
+- **Task 2 (Teachers / Translators, ~30 min):** Suggest a clearer prompt, counterexample, or translation edit via the [lesson edit template](https://github.com/AHALabAI/open-course/issues/new?template=edit.yml)
+- **Prefer not to use GitHub?** Teachers and partners can respond directly on the [AHALab contribute page](https://aha-lab.ai/en/contribute/).
+
+## Live Open Courses on aha-lab.ai
+
+| Theme | Course | Links |
+|---|---|---|
+| Ecology & Citizen Science | Project Avis — Birdsong & Vision AI | [Course](https://aha-lab.ai/en/course/project-avis-pbl/) |
+| Computer Vision & Physics | MoveLab — Capture Every Frame | [Course](https://aha-lab.ai/en/course/movelab-pbl/) · [45-min paper lesson](https://aha-lab.ai/en/course/movelab-pbl/try/) |
+| Accessibility & Inclusion | Walking with Faint Light | [Course](https://aha-lab.ai/en/course/weiguang-inclusive-pbl/) |
+| Human-Centered Design | Shiguang — From Care to First Feedback | [Course](https://aha-lab.ai/en/course/shiguang-idea-to-action/) |
+| Cross-disciplinary Arts | Finger Shadow Theatre | [Course](https://aha-lab.ai/en/course/finger-shadow/) |
+| Game Making & Reflection | Draw Mazes, Care for Animals | [Course](https://aha-lab.ai/en/course/paper-maze-pbl/) · [Teaching retrospective](https://aha-lab.ai/course/paper-maze-pbl/experience/teaching-retrospective.html) |
+
+## Repository Courses
 
 | Course | Available material |
 |---|---|

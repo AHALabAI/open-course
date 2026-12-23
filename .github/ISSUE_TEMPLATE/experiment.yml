@@ -1,0 +1,27 @@
+name: 实验复测 / Test a demo
+description: 报告浏览器实验的可复现行为（无需摄像或个人数据） / Report reproducible demo behaviour
+body:
+  - type: markdown
+    attributes:
+      value: 公开页面，请勿提交学生姓名、学校名称、联系方式、照片、录音或定位信息。Public issue — do not submit student data, photos, contact details, or location info.
+  - type: textarea
+    id: lesson_device
+    attributes:
+      label: 课程网址与设备浏览器 / Lesson URL and device/browser
+      placeholder: https://aha-lab.ai/course/movelab-pbl/ · Windows 11 · Chrome 13x
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 操作步骤与开关设置 / Steps and settings
+      placeholder: 保持摄像头关闭；未勾选/勾选“模拟遮挡”；清空计数后点击“跳一下”各 3 次。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期与实际结果、重复次数 / Expected vs observed and trial count
+      placeholder: 写明正常和异常结果，包括页面状态文案与是否发生卡顿。
+    validations:
+      required: true

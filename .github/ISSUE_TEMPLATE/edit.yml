@@ -1,0 +1,25 @@
+name: 改进材料 / Improve a lesson
+description: 提交一道题、一处翻译、错误勘误或教师说明 / Suggest a teaching, translation, or content edit
+body:
+  - type: markdown
+    attributes:
+      value: 公开页面，请勿提交学生姓名、学校名称、联系方式、照片、录音或定位信息。Public issue — do not submit student data, photos, contact details, or location info.
+  - type: textarea
+    id: lesson_lang
+    attributes:
+      label: 课程网址与语言 / Lesson URL and language
+      placeholder: https://aha-lab.ai/course/movelab-pbl/try/ · zh-CN / en
+    validations:
+      required: true
+  - type: textarea
+    id: target
+    attributes:
+      label: 哪一句或哪一步需要修改 / What needs changing
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议改法与理由 / Proposed edit and rationale
+    validations:
+      required: true
