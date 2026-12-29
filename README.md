@@ -17,7 +17,7 @@
 
 ## 新课上手 · AI 时代的第二大脑
 
-**同学找了半小时，最后买了新书。** 旧书摊该加一个搜索框，还是先把教材版次写清楚？带着这个虚构案例，[走进 3D 工坊](https://aha-lab.ai/?room=1)，点桌上的书。也可以[直接进入 32 页公开课](https://aha-lab.ai/course/personal-knowledge-base/)，从第 19 页试用《创业观察报》。
+**同学找了半小时，最后买了新书。** 旧书摊该加一个搜索框，还是先把教材版次写清楚？带着这个虚构案例，[走进 3D 工坊](https://aha-lab.ai/?room=1)，点桌上的书。也可以[直接进入 32 页公开课](https://aha-lab.ai/course/personal-knowledge-base/)，从[第 19 页试用《创业观察报》](https://aha-lab.ai/course/personal-knowledge-base/lesson/AI%E6%97%B6%E4%BB%A3%E7%9A%84%E7%AC%AC%E4%BA%8C%E5%A4%A7%E8%84%91-%E7%B2%BE%E5%8D%8E%E7%89%88-%E5%9B%BD%E9%99%85%E7%89%88.html?lang=zh-CN#19)。
 
 | 想做什么 | 从这里开始 | 第一次操作 |
 | --- | --- | --- |
@@ -83,9 +83,17 @@ python serve.py --port 8827
 
 ## 看看实际效果
 
-| HTML 课件与讲者窗 | 城市凉岛互动课程 |
-|---|---|
-| [![HTML 课件播放器的流程演示](assets/readme/html-ppt-player.png)](tools/html-ppt-player/README.md) | [![城市凉岛网页活动](assets/readme/cool-island.png)](courses/climate-and-ecology/cool-island/README.md) |
+[![AI 时代的第二大脑 · 走进 3D 工坊，翻开桌上的书进入课程](assets/readme/field-workshop.png)](https://aha-lab.ai/?room=1)
+
+直接试读[《创业观察报》](https://aha-lab.ai/course/personal-knowledge-base/lesson/AI%E6%97%B6%E4%BB%A3%E7%9A%84%E7%AC%AC%E4%BA%8C%E5%A4%A7%E8%84%91-%E7%B2%BE%E5%8D%8E%E7%89%88-%E5%9B%BD%E9%99%85%E7%89%88.html?lang=zh-CN#19)，挑一条订阅，点「写判断」，记下你还缺哪条证据。
+
+[![HTML 课件播放器 · 学生看课件，讲者看讲稿和下一页，点击查看使用说明](assets/readme/field-present.png)](tools/html-ppt-player/README.md)
+
+按[启动说明](tools/html-ppt-player/README.md#启动)打开示例，按 `S` 调出讲者窗。翻一页，看看两块屏幕各显示什么。
+
+[![一平方米的凉岛 · 切换天气，观察凉岛的变化，点击查看实验课程](assets/readme/field-island.png)](courses/climate-and-ecology/cool-island/README.md)
+
+照着[实验指南](courses/climate-and-ecology/cool-island/code/README.md)启动互动页，从「高温使用」切到「强风收纳」，看看遮阳棚怎么变。
 
 ## 找材料与参与改编
 

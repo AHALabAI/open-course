@@ -244,5 +244,29 @@
     "source": "AHALab course promotional illustration with exact course and article QR codes",
     "rights": "CC-BY-4.0 for rights held by AHALab; brand identification and independent likeness rights excluded",
     "sha256": "1eb727969757c8c0869f0245353478eec5b5f87c8056d3cd0fc8bb163ab6d6d3"
+  },
+  {
+    "path": "assets/readme/field-workshop.png",
+    "creator": "AHALab · 极客工坊",
+    "source": "AHALab 3D workshop at aha-lab.ai/?room=1, composed for the course gallery",
+    "rights": "CC BY 4.0 for rights AHALab holds in this illustration or screenshot; trademarks and separate rights are not granted",
+    "sha256": "9f1742fa669720b63d5cb907894c82f55ab5d6227ce321401a8e47dffb777f5e",
+    "bytes": 523082
+  },
+  {
+    "path": "assets/readme/field-present.png",
+    "creator": "AHALab · 极客工坊",
+    "source": "AHALab HTML PPT speaker window from tools/html-ppt-player/web, composed for the course gallery",
+    "rights": "CC BY 4.0 for rights AHALab holds in this illustration or screenshot; trademarks and separate rights are not granted",
+    "sha256": "29bc5af1586d141d1e4bb781003b49766c73785a8a5a4f50c8cba4fee15fd1aa",
+    "bytes": 129079
+  },
+  {
+    "path": "assets/readme/field-island.png",
+    "creator": "AHALab · 极客工坊",
+    "source": "AHALab campus shade illustration from courses/climate-and-ecology/cool-island/code/web, composed for the course gallery",
+    "rights": "CC BY 4.0 for rights AHALab holds in this illustration or screenshot; trademarks and separate rights are not granted",
+    "sha256": "081ebeae3ffee08956306fddc1a3f30aae76d1a01d72ffe8d88f0661045179ca",
+    "bytes": 53496
   }
 ]
