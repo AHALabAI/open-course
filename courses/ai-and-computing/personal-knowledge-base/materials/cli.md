@@ -31,3 +31,14 @@ lark-cli docs +fetch --as user --doc "文档的obj_token" --doc-format markdown
 搜索结果为空时先确认同一账号能在浏览器打开页面。空间列表、文件可见范围、应用 API 权限和用户授权都可能限制结果。用 --help 核对本机版本。避免把终端原始输出发布到公开仓库。
 
 [知识库命令](https://github.com/larksuite/cli/blob/main/skills/lark-wiki/SKILL.md) · [文档读取](https://github.com/larksuite/cli/blob/main/skills/lark-doc/references/lark-doc-fetch.md)
+
+## 在本地对照 Obsidian 里的原话
+
+参照 [Obsidian CLI 官方说明](https://help.obsidian.md/cli) 更新桌面安装程序并在「设置 → 通用」中启用命令行接口。完成注册后重新打开终端，保持练习库在桌面端打开。若文件夹改过名，替换下方库名。
+
+```sh
+obsidian vault="我的创业验证库" search query="第 6 版"
+obsidian vault="我的创业验证库" read file="版本核对卡"
+```
+
+对照飞书中的团队摘要，看看哪条有访谈依据，哪条仍然需要试验。没有 CLI 时用 Obsidian 搜索和快速切换也能完成练习。

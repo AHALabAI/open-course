@@ -15,6 +15,18 @@
 
 这里整理 AHALab · 极客工坊的公开课程与可复用工具。课程围绕两条方向持续展开：与他人合作、关心他人；与真实世界建立联系，通过观察、研究和动手来理解问题。
 
+## 新课上手 · AI 时代的第二大脑
+
+**同学找了半小时，最后买了新书。** 旧书摊该加一个搜索框，还是先把教材版次写清楚？带着这个虚构案例，[走进 3D 工坊](https://aha-lab.ai/?room=1)，点桌上的书。也可以[直接进入 32 页公开课](https://aha-lab.ai/course/personal-knowledge-base/)，从第 19 页试用《创业观察报》。
+
+| 想做什么 | 从这里开始 | 第一次操作 |
+| --- | --- | --- |
+| 离线建一个个人知识库 | [下载旧书台练习库](https://github.com/AHALabAI/open-course/releases/download/personal-knowledge-base-v1.0.0/Obsidian-Book-Desk.zip) | 解压后，在 Obsidian 打开「我的创业验证库」，从「00-从这里开始」跳到「版本核对卡」。无需插件。 |
+| 搭订阅工作台，和 AI 连续对话 | [下载创业观察报创建包](https://github.com/AHALabAI/open-course/releases/download/personal-knowledge-base-v1.0.0/Gazette-Starter.zip) | Windows 桌面版。解压到新文件夹，先读「请先读我.txt」，检查脚本后按搭建指南第 03、04 节操作。 |
+| 和队友一起验证判断 | [飞书协作模板](courses/ai-and-computing/personal-knowledge-base/materials/feishu-template.md) · [命令行教程](courses/ai-and-computing/personal-knowledge-base/materials/cli.md) | 只把可共享的摘要放进小组知识库，用 CLI 找回文档，核对“待验证”一栏。 |
+
+[课程目录](courses/ai-and-computing/personal-knowledge-base/README.md) · [下载页与 SHA-256 校验值](https://github.com/AHALabAI/open-course/releases/tag/personal-knowledge-base-v1.0.0) · [如何检查自己的笔记](courses/ai-and-computing/personal-knowledge-base/assessment.md)
+
 ## 本周就能试的一节课 & 两件小事
 
 - **直接试一节 45 分钟免设备课**：[MoveLab「两帧之间，运动员何时过线？」](https://aha-lab.ai/course/movelab-pbl/try/)（打印 A4 两页即可上课，无需摄像头、网络或账号）
@@ -38,6 +50,7 @@
 
 | 主题 | 课程 | 形式与入口 |
 |---|---|---|
+| AI 与计算 | [AI 时代的第二大脑](courses/ai-and-computing/personal-knowledge-base/README.md) | Obsidian 离线练习库、创业观察报、飞书工作纸和 CLI 练习 |
 | 与世界相连 | [MMCOOL：我们生活在同一个世界](courses/world-and-society/mmcool-worldview/README.md) | 两天各约 120 分钟；已整理第一天的官网课件、讲稿和活动入口 |
 | 气候与生态 | [城市凉岛](courses/climate-and-ecology/cool-island/README.md) | 六节各约 120 分钟；教案和浏览器互动代码可在本机运行 |
 | 空间世界 | [从空间到游戏](courses/spatial-world/spatial-workflows/README.md) | 三个学习模块；交互房间、四层工坊与公开空间重建的完整源码 |

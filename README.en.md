@@ -13,6 +13,16 @@
 
 AHALab explores AI and project-based learning through collaboration, care for others, and connections with the physical world. Observe, investigate, build, compare and revisit a question.
 
+## New workshop · A Second Brain in the AI Age
+
+A student spent half an hour checking textbook editions and bought a new copy. What should a secondhand book stall change first? [Enter the 3D workshop](https://aha-lab.ai/en/?room=1) and select the open book, or [start the 32-slide course](https://aha-lab.ai/en/course/personal-knowledge-base/). Slide 19 opens the Founders Gazette exercise.
+
+- [Offline Obsidian vault](https://github.com/AHALabAI/open-course/releases/download/personal-knowledge-base-v1.0.0/Obsidian-Book-Desk.zip) · Extract the archive and open 我的创业验证库 as a vault. Start with 00-从这里开始.md. No plug-ins required.
+- [Founders Gazette starter kit for Windows](https://github.com/AHALabAI/open-course/releases/download/personal-knowledge-base-v1.0.0/Gazette-Starter.zip) · Build a subscription desk and try the AI sidebar. Inspect the scripts in a fresh folder before installing dependencies.
+- [Feishu worksheet](courses/ai-and-computing/personal-knowledge-base/materials/feishu-template.md) and [CLI walkthrough](courses/ai-and-computing/personal-knowledge-base/materials/cli.md) · Share a short summary and use the CLI to find it again.
+
+The interviews are fictional. The kits and worksheets are in Simplified Chinese. [Course guide](courses/ai-and-computing/personal-knowledge-base/README.en.md) · [Release and checksums](https://github.com/AHALabAI/open-course/releases/tag/personal-knowledge-base-v1.0.0)
+
 ## Try one lesson & two small tasks
 
 - **Ready-to-print 45-minute lesson (no hardware, no sign-up):** [MoveLab — When did the runner cross the line?](https://aha-lab.ai/en/course/movelab-pbl/try/)
@@ -36,6 +46,7 @@ AHALab explores AI and project-based learning through collaboration, care for ot
 
 | Course | Available material |
 |---|---|
+| [A Second Brain in the AI Age](courses/ai-and-computing/personal-knowledge-base/README.en.md) | Two Obsidian kits, a Feishu worksheet and a CLI exercise |
 | [MMCOOL: We share one world](courses/world-and-society/mmcool-worldview/README.md) | A two-day course design; this repository indexes the published Day 1 slides, teacher notes and activities on the course website. |
 | [Cool Island](courses/climate-and-ecology/cool-island/README.md) | Six planned 120-minute sessions and a locally runnable browser activity. Weather examples are illustrative, not live forecasts. |
 | [HTML presentation player](tools/html-ppt-player/README.md) | Three-slide example, speaker window, notes, timers and motion controls. |
