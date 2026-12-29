@@ -24,6 +24,7 @@ AHALab explores AI and project-based learning through collaboration, care for ot
 
 | Theme | Course | Links |
 |---|---|---|
+| Personal knowledge | A Second Brain in the AI Age | [Course](https://aha-lab.ai/en/course/personal-knowledge-base/) · [Obsidian kits and Feishu worksheet](courses/ai-and-computing/personal-knowledge-base/README.en.md) |
 | Ecology & Citizen Science | Project Avis — Birdsong & Vision AI | [Course](https://aha-lab.ai/en/course/project-avis-pbl/) |
 | Computer Vision & Physics | MoveLab — Capture Every Frame | [Course](https://aha-lab.ai/en/course/movelab-pbl/) · [45-min paper lesson](https://aha-lab.ai/en/course/movelab-pbl/try/) |
 | Accessibility & Inclusion | Walking with Faint Light | [Course](https://aha-lab.ai/en/course/weiguang-inclusive-pbl/) |

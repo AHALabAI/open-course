@@ -26,6 +26,7 @@
 
 | 主题 | 课程 | 入口 |
 |---|---|---|
+| 个人知识库 | AI 时代的第二大脑 | [公开课](https://aha-lab.ai/course/personal-knowledge-base/) · [Obsidian 工作台、飞书模板和 CLI 练习](courses/ai-and-computing/personal-knowledge-base/README.md) |
 | 生态公益 AI | Project Avis · 训练你的自然之眼与自然之耳 | [进入课程](https://aha-lab.ai/course/project-avis-pbl/) |
 | 运动视觉与误差 | MoveLab · 捕获每一帧 | [主课](https://aha-lab.ai/course/movelab-pbl/) · [45 分钟试课单](https://aha-lab.ai/course/movelab-pbl/try/) |
 | 无障碍与包容 | 微光同行 · 多元身体与包容未来实验室 | [进入课程](https://aha-lab.ai/course/weiguang-inclusive-pbl/) |

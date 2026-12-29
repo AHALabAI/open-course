@@ -67,6 +67,10 @@
     {
       "id": "finger-shadow",
       "path": "courses/design-and-making/finger-shadow"
+    },
+    {
+      "id": "personal-knowledge-base",
+      "path": "courses/ai-and-computing/personal-knowledge-base"
     }
   ],
   "tools": [

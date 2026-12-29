@@ -1,0 +1,26 @@
+[
+  {
+    "id": "course",
+    "distribution": "external-link",
+    "url": "https://aha-lab.ai/course/personal-knowledge-base/",
+    "rights": "AHALab online course"
+  },
+  {
+    "id": "kits",
+    "distribution": "external-link",
+    "url": "https://github.com/AHALabAI/open-course/releases/tag/personal-knowledge-base-v1.0.0",
+    "rights": "See release license notices"
+  },
+  {
+    "id": "worksheet",
+    "distribution": "included",
+    "path": "materials/feishu-template.md",
+    "rights": "CC BY 4.0"
+  },
+  {
+    "id": "cli",
+    "distribution": "included",
+    "path": "materials/cli.md",
+    "rights": "CC BY 4.0"
+  }
+]

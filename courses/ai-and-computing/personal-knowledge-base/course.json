@@ -1,0 +1,42 @@
+{
+  "id": "personal-knowledge-base",
+  "version": "1.0.0",
+  "primary_topic": "ai-and-computing",
+  "topics": [
+    "ai-and-computing"
+  ],
+  "connection_axes": [
+    "people",
+    "world"
+  ],
+  "title": {
+    "zh-CN": "AI 时代的第二大脑",
+    "en": "A Second Brain in the AI Age"
+  },
+  "summary": {
+    "zh-CN": "从一则旧书访谈出发，给判断找依据，和同学一起验证。",
+    "en": "Trace a claim to a source and design a small test with a classmate."
+  },
+  "content_languages": [
+    "zh-CN",
+    "en"
+  ],
+  "audience": "learners-and-educators",
+  "prerequisites": [
+    "浏览器或 Markdown 阅读器，联网服务可选"
+  ],
+  "format": "paired-workshop",
+  "planned_duration_minutes": 61,
+  "content_license": "CC-BY-4.0",
+  "available_sessions": [
+    {
+      "id": "01-check-a-claim",
+      "title": "查证一条收藏",
+      "planned_minutes": 61,
+      "entry": "syllabus.md",
+      "delivery": "external-website",
+      "url": "https://aha-lab.ai/course/personal-knowledge-base/"
+    }
+  ],
+  "code_entries": []
+}
